@@ -1,4 +1,4 @@
-##Starting
+## Starting
 
 In order to start working with OrientDB you first need to connect to it. For this purpose OrientDB Connection node is used. You specify the following:
 * Connection pool size
